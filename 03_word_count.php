@@ -1,0 +1,1 @@
+<?php $str="PHP is easy"; echo str_word_count($str); ?>

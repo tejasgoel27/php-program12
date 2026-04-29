@@ -1,7 +1,2 @@
-# PHP Programs
-
-This repository contains PHP programs .
-
-## How to run
-Use XAMPP and open:
-http://localhost/php-programs/
+# PHP Lab Programs
+Run using XAMPP/WAMP in htdocs.

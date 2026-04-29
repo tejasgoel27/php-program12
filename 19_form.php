@@ -1,0 +1,1 @@
+<form method="post" action="20_form_handler.php">Name: <input type="text" name="name"><input type="submit"></form>

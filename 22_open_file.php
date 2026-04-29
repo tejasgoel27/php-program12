@@ -1,0 +1,1 @@
+<?php $f=fopen("sample.txt","r"); echo "File Opened"; fclose($f); ?>

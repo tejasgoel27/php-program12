@@ -1,0 +1,1 @@
+<?php $f=fopen("sample.txt","w"); fwrite($f,"Hello PHP File"); fclose($f); echo "File Created"; ?>
