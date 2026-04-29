@@ -1,0 +1,1 @@
+<?php $f=10.5; echo "Float: $f"; ?>

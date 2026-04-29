@@ -1,0 +1,1 @@
+<?php $a=10; echo "Integer: $a"; ?>

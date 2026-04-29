@@ -1,0 +1,1 @@
+<?php $f=fopen("test.txt","w"); var_dump($f); fclose($f); ?>

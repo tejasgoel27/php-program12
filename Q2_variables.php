@@ -1,0 +1,1 @@
+<?php $name="Devil"; echo "Name: $name"; ?>

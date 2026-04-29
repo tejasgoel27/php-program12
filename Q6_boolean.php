@@ -1,0 +1,1 @@
+<?php $flag=true; echo $flag?"True":"False"; ?>

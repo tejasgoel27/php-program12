@@ -1,0 +1,1 @@
+<?php $str="PHP"; echo "String: $str"; ?>

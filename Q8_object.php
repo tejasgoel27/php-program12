@@ -1,0 +1,1 @@
+<?php class T{public $x=5;} $o=new T(); echo $o->x; ?>
